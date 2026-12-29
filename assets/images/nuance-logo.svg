@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60" aria-label="Nuance Gold & Jewelry">
+  <rect width="240" height="60" fill="none"/>
+  <path d="M22 14 L34 30 L22 46 L10 30 Z" fill="none" stroke="#C5A059" stroke-width="1.8"/>
+  <circle cx="22" cy="30" r="3" fill="#4A0E17"/>
+  <text x="50" y="34" font-family="Georgia, serif" font-size="26" font-weight="600" letter-spacing="6" fill="#4A0E17">NUANCE</text>
+  <text x="52" y="48" font-family="Vazirmatn, sans-serif" font-size="10" letter-spacing="2" fill="#C5A059">طلا و جواهرات نیوآنس</text>
+</svg>
