@@ -1,9 +1,9 @@
 /*
-Theme Name: Nuance Jewelry (نیوآنس)
+Theme Name: Nuance Jewelry (نوآنس)
 Theme URI: https://nuancegold.ir
 Author: Behzad Ghaffari / Nuance Studio
 Author URI: https://nuancegold.ir
-Description: قالب فروشگاهی کاملاً اختصاصی، فارسی و راست‌چین (RTL) برای فروشگاه طلا و جواهرات Nuance (نیوآنس)، با الهام از طراحی مینیمال و لوکس Orel Gallery. بسیار سبک، سئوفرندلی، بهینه‌شده برای امتیاز +95 در Lighthouse، همراه با جستجوی ایجکس، مگامنو، فیلتر ایجکس محصولات، سبد خرید کشویی، پنل تنظیمات حرفه‌ای و سیستم نصب و راه‌اندازی خودکار یک‌کلیکی.
+Description: قالب فروشگاهی کاملاً اختصاصی، فارسی و راست‌چین (RTL) برای فروشگاه طلا و جواهرات Nuance (نوآنس)، با الهام از طراحی مینیمال و لوکس Orel Gallery. بسیار سبک، سئوفرندلی، بهینه‌شده برای امتیاز +95 در Lighthouse، همراه با جستجوی ایجکس، مگامنو، فیلتر ایجکس محصولات، سبد خرید کشویی، پنل تنظیمات حرفه‌ای و سیستم نصب و راه‌اندازی خودکار یک‌کلیکی.
 Version: 1.0.0
 Requires at least: 6.0
 Tested up to: 6.7
@@ -14,65 +14,58 @@ Text Domain: nuance
 Tags: e-commerce, woocommerce, rtl-language-support, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, threaded-comments, translation-ready
 */
 
-/* CSS Variables - Nuance Brand Identity (Dark Burgundy, Ivory, Gold) */
+/* Vazirmatn v33.003 — bundled locally, SIL Open Font License (assets/fonts/OFL.txt). */
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/Vazirmatn-Variable.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+/* Nuance brand, retained; typography can be overridden by one token. */
 :root {
-    --nuance-burgundy: #4A0E17;
-    --nuance-burgundy-dark: #2E080E;
-    --nuance-burgundy-light: #6B1A26;
-    --nuance-ivory: #FBF9F5;
-    --nuance-ivory-alt: #F3EFE6;
-    --nuance-gold: #C5A059;
-    --nuance-gold-light: #E2C792;
-    --nuance-text: #1F1B18;
-    --nuance-text-muted: #6E655E;
-    --nuance-border: #E5DED3;
-    --nuance-white: #FFFFFF;
-    --nuance-radius: 4px;
-    --nuance-shadow: 0 10px 30px rgba(46, 8, 14, 0.08);
-    --nuance-transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    --nuance-font: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    --nuance-burgundy: #4a0e17;
+    --nuance-burgundy-dark: #2e080e;
+    --nuance-burgundy-light: #6b1a26;
+    --nuance-ivory: #fbf9f5;
+    --nuance-ivory-alt: #f0eae2;
+    --nuance-gold: #c5a059;
+    --nuance-gold-light: #e2c792;
+    --nuance-text: #211b19;
+    --nuance-text-muted: #645850;
+    --nuance-border: #ded5ca;
+    --nuance-white: #fffdfa;
+    --nuance-radius: 12px;
+    --nuance-card-radius: 20px;
+    --nuance-panel-radius: 24px;
+    --nuance-shadow: 0 8px 24px rgba(33, 27, 25, .10);
+    --nuance-ease: cubic-bezier(.22, 1, .36, 1);
+    --nuance-font: 'Vazirmatn', 'Noto Sans Arabic', Tahoma, 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    --page-gutter: clamp(16px, 4vw, 48px);
+    --section-space: clamp(48px, 7vw, 96px);
 }
-
-*, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    direction: rtl;
-    scroll-behavior: smooth;
-    font-size: 16px;
-}
-
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 100%; scroll-padding-top: 96px; scroll-padding-block-start: 96px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
     font-family: var(--nuance-font);
-    background-color: var(--nuance-ivory);
+    background: var(--nuance-ivory);
     color: var(--nuance-text);
-    line-height: 1.7;
+    line-height: 1.75;
+    font-variant-numeric: tabular-nums;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+    letter-spacing: 0;
 }
-
-a {
-    color: inherit;
-    text-decoration: none;
-    transition: var(--nuance-transition);
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
-
-ul, ol {
-    list-style: none;
-}
-
-.container {
-    width: 100%;
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 0 20px;
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+ul, ol { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+input { font-size: 1rem; }
+button, a, label, p, h1, h2, h3, h4, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.4; font-weight: 500; }
+:focus-visible { outline: 2px solid var(--nuance-burgundy-light); outline-offset: 4px; }
+[hidden] { display: none !important; }
+.container { inline-size: 100%; max-inline-size: 1320px; margin-inline: auto; padding-inline: var(--page-gutter); padding-left: max(var(--page-gutter), env(safe-area-inset-left, 0px)); padding-right: max(var(--page-gutter), env(safe-area-inset-right, 0px)); }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; animation-duration: 0s !important; }
 }
