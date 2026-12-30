@@ -1,0 +1,44 @@
+name: Storefront compatibility
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  storefront:
+    name: ${{ matrix.os }} / ${{ matrix.engines }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            engines: chromium firefox webkit
+          - os: windows-latest
+            engines: chromium
+          - os: macos-latest
+            engines: webkit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install test dependency
+        run: npm install --no-save --no-package-lock playwright@1.62.1
+      - name: Install browsers (Linux)
+        if: runner.os == 'Linux'
+        run: npx playwright install --with-deps ${{ matrix.engines }}
+      - name: Install browsers (Windows and macOS)
+        if: runner.os != 'Linux'
+        run: npx playwright install ${{ matrix.engines }}
+      - name: Test storefront across viewport sizes
+        run: node tests/compatibility.cjs ${{ matrix.engines }}
+      - name: Save preview screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots-${{ matrix.os }}
+          path: test-artifacts/
+          if-no-files-found: ignore
