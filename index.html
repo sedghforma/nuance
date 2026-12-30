@@ -15,7 +15,7 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a>
-  <div class="nuance-topbar">ارسال رایگان با بسته‌بندی اختصاصی برای سفارش‌های بالای ۱۰ میلیون تومان</div>
+  <div class="nuance-topbar">شرایط نمونه: ارسال رایگان با بسته‌بندی اختصاصی برای سفارش‌های بالای ۱۰ میلیون تومان</div>
   <header class="nuance-header">
     <div class="container header-inner">
       <a href="#top" class="site-logo" aria-label="نیوآنس، صفحه اصلی"><img src="./assets/images/nuance-logo.svg" alt="Nuance Gold & Jewelry" width="240" height="60"></a>
@@ -35,7 +35,7 @@
         </ul>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn mobile-menu-btn" aria-label="منو" aria-expanded="false" aria-controls="mobile-menu" data-open="menu"><span class="hamburger" aria-hidden="true"></span></button>
+        <button type="button" class="icon-btn mobile-menu-btn" aria-label="منو" aria-expanded="false" aria-controls="menu-panel" data-open="menu"><span class="hamburger" aria-hidden="true"></span></button>
         <button type="button" class="icon-btn" aria-label="جستجو" data-open="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
         <button type="button" class="icon-btn account-btn" aria-label="حساب کاربری" data-open="account"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
         <button type="button" class="icon-btn" aria-label="سبد خرید" data-open="cart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" id="cart-count">۰</span></button>
@@ -45,21 +45,22 @@
   <main id="main-content">
     <section class="nuance-hero">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-heading">
           <span class="hero-subtitle">کلکسیون اختصاصی ۱۴۰۵</span>
-          <h1 class="hero-title">ظرافتِ ماندگار، درخششِ بی‌همتا</h1>
-          <p class="hero-desc">طراحی مینیمال و مدرن در طلای ۱۸ عیار، با بسته‌بندی اختصاصی زرشکی و عاجی برند نیوآنس.</p>
+          <h1 class="hero-title">زیورآلات طلای ۱۸ عیار</h1>
+        </div>
+        <div class="hero-content">
+          <p class="hero-desc">طراحی‌های ظریف نیوآنس برای استفاده روزمره و مناسبت‌های خاص، با بسته‌بندی اختصاصی زرشکی و عاجی.</p>
           <div class="hero-cta-group">
             <a href="#shop" data-category="" class="btn btn-gold">مشاهده کلکسیون</a>
             <a href="#shop" data-category="set" class="btn btn-outline hero-outline">ست‌های مجلسی</a>
           </div>
         </div>
-        <div class="hero-visual"><div class="hero-placeholder" lang="en">NUANCE GOLD</div></div>
       </div>
     </section>
     <section class="section-pad" id="categories">
       <div class="container">
-        <div class="section-header"><h2>دسته‌بندی‌های نیوآنس</h2><p>انتخابی هوشمندانه از زیورآلات ظریف، مدرن و ماندگار</p></div>
+        <div class="section-header"><h2>دسته‌بندی زیورآلات</h2><p>براساس نوع زیورآلات انتخاب کنید</p></div>
         <div class="cat-grid">
           <a href="#shop" data-category="bracelet" class="cat-card"><h3>دستبند</h3><span>طراحی‌های زنجیری و ظریف</span></a>
           <a href="#shop" data-category="ring" class="cat-card"><h3>انگشتر</h3><span>سولیتر و مینیمال روزمره</span></a>
@@ -72,14 +73,14 @@
     </section>
     <section class="section-pad latest-section" id="latest">
       <div class="container">
-        <div class="section-header"><h2>جدیدترین‌های گالری</h2><p>تازه‌ترین طراحی‌های طلای ۱۸ عیار نیوآنس</p></div>
+        <div class="section-header"><h2>جدیدترین‌های گالری</h2><p>طرح‌های نمونه کلکسیون</p></div>
         <div class="nuance-products-grid" id="latest-products"></div>
         <div class="center shop-link"><a href="#shop" data-category="" class="btn btn-outline">مشاهده همه محصولات</a></div>
       </div>
     </section>
     <section class="section-pad" id="shop">
       <div class="container">
-        <div class="section-header"><h2>فروشگاه نیوآنس</h2><p>محصولات نمونه برای نمایش قالب</p></div>
+        <div class="section-header"><h2>فروشگاه نیوآنس</h2><p>۶ محصول نمونه؛ قیمت‌ها واقعی نیستند</p></div>
         <div class="shop-toolbar">
           <div class="filter-group"><label for="category-filter">دسته‌بندی</label><select id="category-filter"><option value="">همه دسته‌بندی‌ها</option><option value="bracelet">دستبند</option><option value="ring">انگشتر</option><option value="necklace">گردنبند</option><option value="halfset">نیم‌ست</option><option value="set">ست</option><option value="pendant">آویز</option></select></div>
           <div class="filter-group"><label for="sort-filter">مرتب‌سازی</label><select id="sort-filter"><option value="latest">جدیدترین</option><option value="title">الفبایی</option><option value="cheap">ارزان‌ترین</option><option value="expensive">گران‌ترین</option></select></div>
@@ -93,23 +94,23 @@
   <footer class="nuance-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-col" id="about"><h4>درباره برند Nuance (نیوآنس)</h4><p>گالری آنلاین طلا و جواهرات نیوآنس، ارائه‌دهنده زیورآلات مینیمال و مدرن ۱۸ عیار با بسته‌بندی اختصاصی زرشکی و عاجی.</p></div>
+        <div class="footer-col" id="about"><h4>درباره برند نیوآنس</h4><p>گالری آنلاین طلا و جواهرات نیوآنس، ارائه‌دهنده زیورآلات مینیمال و مدرن ۱۸ عیار با بسته‌بندی اختصاصی زرشکی و عاجی.</p></div>
         <div class="footer-col"><h4>دسته‌بندی‌ها</h4><ul><li><a href="#shop" data-category="bracelet">دستبند</a></li><li><a href="#shop" data-category="ring">انگشتر</a></li><li><a href="#shop" data-category="necklace">گردنبند</a></li><li><a href="#shop" data-category="halfset">نیم‌ست</a></li></ul></div>
         <div class="footer-col"><h4>خدمات مشتریان</h4><ul><li><a href="#shop" data-category="">فروشگاه</a></li><li><button class="footer-button" data-open="cart">سبد خرید</button></li><li><button class="footer-button" data-open="account">حساب کاربری و پیگیری سفارش</button></li></ul></div>
         <div class="footer-col" id="contact"><h4>ارتباط با ما</h4><p>اطلاعات تماس در نسخه اصلی فروشگاه تکمیل می‌شود.</p></div>
       </div>
-      <div class="footer-bottom">© <span id="current-year">2026</span> Nuance Gold & Jewelry · نسخه نمایشی، بدون خرید واقعی</div>
+      <div class="footer-bottom">© <span id="current-year">۲۰۲۶</span> <bdi lang="en">Nuance Gold &amp; Jewelry</bdi> · نسخه نمایشی، بدون خرید واقعی</div>
     </div>
   </footer>
 
   <div id="overlay" class="nuance-modal-overlay" aria-hidden="true"></div>
   <section id="search-panel" class="nuance-search-modal demo-panel" role="dialog" aria-modal="true" aria-label="جستجوی محصولات" aria-hidden="true" inert>
-    <div class="panel-top"><h2>جستجوی محصولات</h2><button class="icon-btn" data-close aria-label="بستن">×</button></div>
-    <div class="search-input-wrap"><input id="search-input" type="search" placeholder="نام محصول را وارد کنید..." aria-label="نام محصول" autocomplete="off"></div>
+    <div class="panel-top"><h2>جستجوی محصولات</h2><button class="icon-btn close-btn" data-close aria-label="بستن"><span aria-hidden="true"></span></button></div>
+    <div class="search-input-wrap"><input id="search-input" type="search" placeholder="نام محصول" aria-label="نام محصول" autocomplete="off"></div>
     <div id="nuance-search-results" aria-live="polite"></div>
   </section>
   <aside id="cart-panel" class="nuance-cart-drawer demo-panel" role="dialog" aria-modal="true" aria-label="سبد خرید" aria-hidden="true" inert>
-    <div class="drawer-header"><h3>سبد خرید شما</h3><button class="icon-btn" data-close aria-label="بستن">×</button></div>
+    <div class="drawer-header"><h3>سبد خرید شما</h3><button class="icon-btn close-btn" data-close aria-label="بستن"><span aria-hidden="true"></span></button></div>
     <div class="drawer-body" id="cart-items"></div>
     <div class="drawer-footer" id="cart-footer">
       <div class="cart-total"><span>جمع کل</span><strong id="cart-total">۰ تومان</strong></div>
@@ -118,22 +119,22 @@
     </div>
   </aside>
   <aside id="menu-panel" class="nuance-cart-drawer demo-panel" role="dialog" aria-modal="true" aria-label="منوی موبایل" aria-hidden="true" inert>
-    <div class="drawer-header"><h3>منوی نیوآنس</h3><button class="icon-btn" data-close aria-label="بستن">×</button></div>
+    <div class="drawer-header"><h3>منوی نیوآنس</h3><button class="icon-btn close-btn" data-close aria-label="بستن"><span aria-hidden="true"></span></button></div>
     <nav id="mobile-menu" class="drawer-body mobile-links" aria-label="منوی موبایل">
       <a href="#top">صفحه اصلی</a><a href="#shop" data-category="">فروشگاه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#about">درباره نیوآنس</a><a href="#contact">تماس با ما</a><button type="button" data-open="account">حساب کاربری</button>
     </nav>
   </aside>
   <section id="detail-panel" class="popup demo-panel" role="dialog" aria-modal="true" aria-label="جزئیات محصول" aria-hidden="true" inert>
-    <div class="panel-top"><h2>جزئیات محصول</h2><button class="icon-btn" data-close aria-label="بستن">×</button></div>
+    <div class="panel-top"><h2>جزئیات محصول</h2><button class="icon-btn close-btn" data-close aria-label="بستن"><span aria-hidden="true"></span></button></div>
     <div id="product-detail"></div>
   </section>
   <section id="account-panel" class="popup demo-panel" role="dialog" aria-modal="true" aria-label="حساب کاربری" aria-hidden="true" inert>
-    <div class="panel-top"><h2>حساب کاربری</h2><button class="icon-btn" data-close aria-label="بستن">×</button></div>
+    <div class="panel-top"><h2>حساب کاربری</h2><button class="icon-btn close-btn" data-close aria-label="بستن"><span aria-hidden="true"></span></button></div>
     <p>این نسخه تنها برای پیش‌نمایش قالب آماده شده است. ورود، ثبت‌نام و پیگیری سفارش پس از اتصال به وردپرس و ووکامرس قابل استفاده خواهد بود.</p>
     <button class="btn btn-outline" data-close>بازگشت به فروشگاه</button>
   </section>
   <section id="checkout-panel" class="popup demo-panel" role="dialog" aria-modal="true" aria-label="تسویه حساب نمایشی" aria-hidden="true" inert>
-    <div class="panel-top"><h2>تسویه حساب نمایشی</h2><button class="icon-btn" data-close aria-label="بستن">×</button></div>
+    <div class="panel-top"><h2>تسویه حساب نمایشی</h2><button class="icon-btn close-btn" data-close aria-label="بستن"><span aria-hidden="true"></span></button></div>
     <p>سبد خرید شما آماده است. در این نسخه امکان ثبت اطلاعات شخصی، سفارش یا انتقال به درگاه پرداخت وجود ندارد.</p>
     <div class="cart-total"><span>جمع سبد خرید</span><strong id="checkout-total"></strong></div>
     <button class="btn btn-outline" data-open="cart">بازگشت به سبد خرید</button>

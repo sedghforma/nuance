@@ -33,7 +33,7 @@ try {
 
 function productCard(p) {
   return `<article class="nuance-product-card">
-    <button class="product-thumb" data-product="${p.id}" type="button" aria-label="مشاهده ${p.title}"><span class="product-placeholder" lang="en">NUANCE</span></button>
+    <button class="product-thumb" data-product="${p.id}" type="button" aria-label="مشاهده ${p.title}"><span class="product-placeholder">تصویر موجود نیست</span></button>
     <div class="product-info">
       <button class="product-title" type="button" data-product="${p.id}">${p.title}</button>
       <div class="product-price">${price(p.price)}</div>
@@ -82,7 +82,7 @@ function renderCart() {
   $('checkout-total').textContent = price(total());
   $('cart-items').innerHTML = selected.map(p =>
     `<div class="cart-item">
-      <div class="cart-item-thumb" lang="en">NUANCE</div><div>
+      <div class="cart-item-thumb" aria-hidden="true"></div><div>
       <h4>${p.title}</h4><div class="cart-item-price">${price(p.price * cart[p.id])}</div>
       <div class="qty-control"><button type="button" data-quantity="${p.id}" data-change="-1" aria-label="کاهش تعداد ${p.title}">−</button><span>${number.format(cart[p.id])}</span><button type="button" data-quantity="${p.id}" data-change="1" aria-label="افزایش تعداد ${p.title}">+</button><button type="button" class="remove" data-remove="${p.id}">حذف</button></div>
       </div></div>`
@@ -127,7 +127,7 @@ function openPanel(name, trigger) {
 function showDetail(id, trigger) {
   const p = byId(id);
   if (!p) return;
-  $('product-detail').innerHTML = `<div class="product-thumb"><span class="product-placeholder" lang="en">NUANCE</span></div><h3>${p.title}</h3><div class="product-price">${price(p.price)}</div><p>طراحی مینیمال، وزن سبک، مناسب استفاده روزمره و هدیه.</p><button class="btn btn-primary" data-add="${p.id}" type="button">افزودن به سبد خرید</button><p class="demo-hint">محصول و قیمت نمونه؛ تصویر واقعی هنوز وارد نشده است.</p>`;
+  $('product-detail').innerHTML = `<div class="product-thumb"><span class="product-placeholder">تصویر موجود نیست</span></div><h3>${p.title}</h3><div class="product-price">${price(p.price)}</div><p>طراحی مینیمال، وزن سبک، مناسب استفاده روزمره و هدیه.</p><button class="btn btn-primary" data-add="${p.id}" type="button">افزودن به سبد خرید</button><p class="demo-hint">محصول و قیمت نمونه؛ تصویر واقعی هنوز وارد نشده است.</p>`;
   openPanel('detail', trigger);
 }
 document.addEventListener('click', event => {
@@ -178,7 +178,6 @@ document.addEventListener('keydown', event => {
 $('search-input').addEventListener('input',renderSearch);
 category.addEventListener('change',renderShop);
 sort.addEventListener('change',renderShop);
-window.addEventListener('scroll',() => document.querySelector('.nuance-header').classList.toggle('scrolled',scrollY > 40),{passive:true});
-$('current-year').textContent = String(new Date().getFullYear());
+$('current-year').textContent = number.format(new Date().getFullYear()).replace(/٬/g,'');
 $('latest-products').innerHTML = [...products].reverse().slice(0,4).map(productCard).join('');
 renderSearch(); renderShop(); renderCart();
